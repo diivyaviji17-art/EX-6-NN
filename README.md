@@ -16,8 +16,6 @@ Step 8:Make predictions on the testing set using mlp.predict(X_test).<BR>
 Step 9:Evaluate the model's accuracy by comparing the predicted labels (y_pred) with the actual labels (y_test) using accuracy_score().<BR>
 Step 10:Print the accuracy of the model.<BR>
 Step 11:Plot the error convergence during training using plt.plot() and plt.show().<BR>
-
-
 <H3>Program: </H3>
 ```
 import numpy as np
@@ -68,12 +66,8 @@ print(conf_matrix)
 print("\nClassification Report:")
 print(classification_rep)
 ```
-
-
 <H3>Output:</H3>
 <img width="810" height="612" alt="Screenshot 2026-12-05 132555" src="https://github.com/user-attachments/assets/73f1b2e4-12a3-4fb4-9acf-6d112ad905ae" />
 <img width="792" height="313" alt="Screenshot 2026-12-05 132610" src="https://github.com/user-attachments/assets/382b647c-dc5a-4a1e-b409-eec07ee8fafa" />
-
-
 <H3>Results:</H3>
 Thus, an ANN with MLP is constructed and trained to predict the heart attack using python.
